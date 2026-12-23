@@ -17,7 +17,7 @@
 | --- | --- | --- | --- |
 | 0 (`stdlib` only) | `http://127.0.0.1:8101` | 11 | 14 |
 
-- **Zoth Studio v2 Dossier**: [https://zoth.nullai.tech/tools/regex-droid-builder](https://zoth.nullai.tech/tools/regex-droid-builder)
+- **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/regex-droid-builder](https://zoth.tech/tools/regex-droid-builder)
 - **Default Loopback Endpoint**: `http://127.0.0.1:8101`
 - **Runtime Dependencies**: Zero external Python runtime packages (100% Python `stdlib`)
 - **License**: MIT
@@ -27,7 +27,7 @@
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/regex-droid-builder.git
+git clone https://github.com/NullAITech/regex-droid-builder.git
 cd regex-droid-builder
 python3 -m pip install -e ".[dev]"
 
@@ -100,7 +100,7 @@ Module file names on disk are `ast_engine.py`, `automaton_engine.py`, `formal_ve
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/regex-droid-builder.git
+git clone https://github.com/NullAITech/regex-droid-builder.git
 cd regex-droid-builder
 python3 -m pip install -e ".[dev]"
 
